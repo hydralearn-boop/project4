@@ -24,6 +24,110 @@
         </nav>
     </header>
     
+    <main class="container listing-page-content">
+        <aside class="sidebar-filters">
+            <h3>Refine Your Search</h3>
+
+            <div class="filter-groups">
+                <div class="filter-group">
+                    <label for="type-filter">
+                        Property Type
+                    </label>
+                    <select name="type-filter" id="type-filter">
+                        <option value="">Any</option>
+                        <option value="">House</option>
+                        <option value="">Condo</option>
+                        <option value="">Appartment</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="price-max">Max Price ($)</label>
+                    <input type="number" name="" id="price-max" placeholder="e.g. 500,000">
+                </div>
+                <div class="filter-group">
+                    <label for="beds-filter">
+                        Bedrooms (min)
+                    </label>
+                    <select name="" id="beds-filter">
+                        <option value="1">1+</option>
+                        <option value="2">2+</option>
+                        <option value="3">3+</option>
+                        <option value="4">4+</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="bath-filter">Bathrooms (min)</label>
+                    <select name="" id="bath-filter">
+                        <option value="1">1+</option>
+                        <option value="2">2+</option>
+                        <option value="3">3+</option>
+                        <option value="4">4+</option>
+                    </select>
+                </div>
+            </div>
+            <button class="button-primary">Apply Filters</button>
+        </aside>
+
+        <section class="main-listings">
+            <div class="listing-header">
+                <h1>3 Results Found</h1>
+                <div class="sort-options">
+                    <label for="sort-by">
+                        Sort By:
+                    </label>
+                    <select name="sorting" id="sort-by">
+                        <option value="">Price (Highest)</option>
+                        <option value="">Price (Lowest)</option>
+                        <option value="">Newest Listings</option>
+                        <option value="">Largest Sq. ft</option>
+                    </select>
+                </div>
+            </div>
+            <div class="property-grid listing-page-grid">
+                <article class="property-card">
+                    <img src="assets/pic2.webp" alt="">
+                    <div class="card-content">
+                        <h3>$450,000</h3>
+                        <p>3 Bed | 2 Bath | 1,800 sqft</p>
+                        <p class="location">
+                            Yangon, Myanmar
+                        </p>
+                        <a href="detail.html" class="button-link">View Details</a>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <img src="assets/pic3.jpg" alt="">
+                    <div class="card-content">
+                        <h3>$450,000</h3>
+                        <p>3 Bed | 2 Bath | 1,800 sqft</p>
+                        <p class="location">
+                            Yangon, Myanmar
+                        </p>
+                        <a href="detail.html" class="button-link">View Details</a>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <img src="assets/pic4.webp" alt="">
+                    <div class="card-content">
+                        <h3>$450,000</h3>
+                        <p>3 Bed | 2 Bath | 1,800 sqft</p>
+                        <p class="location">
+                            Yangon, Myanmar
+                        </p>
+                        <a href="detail.html" class="button-link">View Details</a>
+                    </div>
+                </article>
+            </div>
+            <div class="pagination">
+                <a href="#"><< Prev</a>
+                <a href="#">1</a>
+                <a href="#">2</a>
+                <a href="#" class="current">3</a>
+                <a href="#">4</a>
+                <a href="#">Next >></a>
+            </div>
+        </section>
+    </main>
 
 
     <footer>
